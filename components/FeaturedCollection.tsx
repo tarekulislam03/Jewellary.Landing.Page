@@ -20,13 +20,13 @@ export default function FeaturedCollection({ items }: FeaturedCollectionProps) {
             Our Collections
           </span>
           <h2 className="font-serif text-3xl sm:text-4xl font-light text-[#2A2422] tracking-tight">
-            Pick You Perfect Match
+            Pick Your Perfect Match
           </h2>
         </div>
 
         {/* 4-Column Minimalist Grid */}
         <div className="w-full mb-8 sm:mb-10">
-          <CatalogGrid initialItems={items} showCategoryFilter={false} maxItems={4} />
+          <CatalogGrid initialItems={items} showCategoryFilter={false} maxItems={8} />
         </div>
 
         {/* Centered Minimalist Rectangular Button CTA */}
